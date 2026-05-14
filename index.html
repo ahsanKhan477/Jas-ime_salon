@@ -3,284 +3,217 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jasmine Beauty Salon | Luxury Bridal Makeup</title>
-    <!-- Google Fonts: Playfair Display for luxury headings, Poppins for modern text -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <!-- FontAwesome for Icons -->
+    <title>Mahnoor Beauty Parlor | Luxury Bridal Makeup</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <!-- Custom Glow Cursor
-    <div class="cursor-glow"></div> -->
-    
-    <!-- Scroll Progress -->
-    <div class="scroll-progress"></div>
 
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#" class="logo">Jasmine<span>.</span></a>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#packages">Packages</a></li>
-                <li><a href="#gallery">Gallery</a></li>
-                <li><a href="#contact">Contact</a></li>
+<!-- Scroll Progress -->
+<div class="scroll-progress"></div>
+
+<!-- Navigation -->
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+
+        <a href="#" class="logo">Mahnoor<span>.</span></a>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button class="theme-toggle" id="theme-btn">
+                <i class="fas fa-sun"></i>
+            </button>
+            <a href="#appointment" class="btn btn-primary nav-btn">Book Now</a>
+        </div>
+
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-bg">
+        <div class="overlay"></div>
+        <img src="banner6.jpg" class="parallax-img">
+    </div>
+
+    <div class="hero-content">
+        <span class="subtitle">Karachi's Premium Beauty Studio</span>
+        <h1 class="title">Where Beauty Meets <span class="text-glow">Luxury</span></h1>
+        <p class="description">Professional Bridal Makeup, Hair Styling & Beauty Services</p>
+
+        <div class="hero-btns">
+            <a href="#appointment" class="btn btn-primary">Book Appointment</a>
+            <a href="#services" class="btn btn-outline">Explore Services</a>
+        </div>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about" class="about section-padding">
+    <div class="container split-layout">
+
+        <div class="about-img-wrapper">
+            <div class="glass-card img-card">
+                <img src="under salon.jpg">
+            </div>
+        </div>
+
+        <div class="about-text">
+            <h2 class="section-title">The Art of <span>Transformation</span></h2>
+
+            <p>
+                Welcome to Mahnoor Beauty Parlor, located in Korangi, Karachi.
+                We specialize in bridal makeup, party makeup, and professional hair styling.
+            </p>
+
+            <p>
+                Our goal is to enhance your natural beauty with modern techniques and premium products.
+            </p>
+
+            <ul class="feature-list">
+                <li><i class="fas fa-check-circle"></i> Certified Artists</li>
+                <li><i class="fas fa-check-circle"></i> Premium Products</li>
+                <li><i class="fas fa-check-circle"></i> Professional Experience</li>
             </ul>
-            <div class="nav-actions">
-                <button class="theme-toggle" id="theme-btn" aria-label="Toggle Theme">
-                    <i class="fas fa-sun"></i>
-                </button>
-                <a href="#appointment" class="btn btn-primary nav-btn">Book Now</a>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-bg">
-            <div class="overlay"></div>
-            <img src="banner6.jpg" alt="Bridal Makeup Background" class="parallax-img">
-        </div>
-        
-        <!-- Floating Particles -->
-        <div class="particles">
-            <div class="particle p1"></div>
-            <div class="particle p2"></div>
-            <div class="particle p3"></div>
-            <div class="particle p4"></div>
         </div>
 
-        <div class="hero-content reveal fade-up">
-            <span class="subtitle">Karachi's Premium Beauty Studio</span>
-            <h1 class="title">Where Beauty Meets <span class="text-glow">Luxury</span></h1>
-            <p class="description">Professional Bridal Makeup, Hair Styling & Beauty Services by industry experts.</p>
-            <div class="hero-btns">
-                <a href="#appointment" class="btn btn-primary btn-glow">Book Appointment</a>
-                <a href="#services" class="btn btn-outline">Explore Services</a>
+    </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="services section-padding">
+    <div class="container">
+
+        <h2 class="section-title">Our <span>Services</span></h2>
+
+        <div class="grid-services">
+
+            <div class="glass-card service-card">
+                <h3>Bridal Makeup</h3>
             </div>
+
+            <div class="glass-card service-card">
+                <h3>Party Makeup</h3>
+            </div>
+
+            <div class="glass-card service-card">
+                <h3>Hair Styling</h3>
+            </div>
+
+            <div class="glass-card service-card">
+                <h3>Facial & Skin Care</h3>
+            </div>
+
         </div>
-    </section>
 
-    <!-- About Section -->
-    <section id="about" class="about section-padding">
-        <div class="container split-layout">
-            <div class="about-img-wrapper reveal slide-left">
-                <div class="glass-card img-card">
-                    <img src="under salon.jpg" alt="Jasmine Salon Interior">
-                    <div class="floating-badge">
-                        <i class="fas fa-star"></i>
-                        <span>Top Rated in Karachi</span>
-                    </div>
-                </div>
+    </div>
+</section>
+
+<!-- Packages -->
+<section id="packages" class="packages section-padding">
+    <div class="container">
+
+        <h2 class="section-title">Luxury <span>Packages</span></h2>
+
+        <div class="grid-packages">
+
+            <div class="glass-card package-card">
+                <h3>Party Package</h3>
+                <p>Elegant party makeup look</p>
             </div>
-            <div class="about-text reveal slide-right">
-                <h2 class="section-title">The Art of <br><span>Transformation</span></h2>
-                <p>Welcome to Jasmine Beauty Salon, located in the heart of Shadman Town, Karachi. We specialize in high-end bridal makeup, modern hair styling, and luxury skincare.</p>
-                <p>Our studio blends international beauty standards with deep Pakistani traditions, ensuring every bride looks breathtaking on her special day.</p>
-                <ul class="feature-list">
-                    <li><i class="fas fa-check-circle"></i> Certified Master Makeup Artists</li>
-                    <li><i class="fas fa-check-circle"></i> Premium International Brands</li>
-                    <li><i class="fas fa-check-circle"></i> VIP Luxury Experience</li>
-                </ul>
+
+            <div class="glass-card package-card premium">
+                <h3>Bridal Package</h3>
+                <p>Full premium bridal makeover</p>
             </div>
+
         </div>
-    </section>
 
-    <!-- Services Section -->
-    <section id="services" class="services section-padding">
-        <div class="container">
-            <div class="text-center reveal fade-up">
-                <h2 class="section-title">Our <span>Services</span></h2>
-                <p class="section-subtitle">Discover our exclusive range of beauty treatments</p>
-            </div>
-            <div class="grid-services">
-                <!-- Service Cards -->
-                <div class="glass-card service-card reveal fade-up">
-                    <div class="icon-wrapper"><i class="fas fa-magic"></i></div>
-                    <h3>Bridal Makeup</h3>
-                    <p>Signature HD & Airbrush makeup for your big day.</p>
-                </div>
-                <div class="glass-card service-card reveal fade-up" style="transition-delay: 0.1s;">
-                    <div class="icon-wrapper"><i class="fas fa-glass-cheers"></i></div>
-                    <h3>Party Makeup</h3>
-                    <p>Glamorous and flawless looks for events and parties.</p>
-                </div>
-                <div class="glass-card service-card reveal fade-up" style="transition-delay: 0.2s;">
-                    <div class="icon-wrapper"><i class="fas fa-cut"></i></div>
-                    <h3>Hair Styling</h3>
-                    <p>Modern cuts, blowouts, and intricate bridal updos.</p>
-                </div>
-                <div class="glass-card service-card reveal fade-up" style="transition-delay: 0.3s;">
-                    <div class="icon-wrapper"><i class="fas fa-spa"></i></div>
-                    <h3>Skin Care & Facial</h3>
-                    <p>Rejuvenating treatments, dermaplaning, and glow facials.</p>
-                </div>
-                <div class="glass-card service-card reveal fade-up" style="transition-delay: 0.4s;">
-                    <div class="icon-wrapper"><i class="fas fa-paint-brush"></i></div>
-                    <h3>Hair Color & Keratin</h3>
-                    <p>Balayage, highlights, and premium keratin smoothing.</p>
-                </div>
-                <div class="glass-card service-card reveal fade-up" style="transition-delay: 0.5s;">
-                    <div class="icon-wrapper"><i class="fas fa-leaf"></i></div>
-                    <h3>Bridal Mehndi</h3>
-                    <p>Intricate and traditional organic henna designs.</p>
-                </div>
-            </div>
+    </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="gallery section-padding">
+    <div class="container">
+
+        <h2 class="section-title">Gallery</h2>
+
+        <div class="masonry-grid">
+            <img src="hairs1.jpg">
+            <img src="hairs2.jpg">
+            <img src="MEHNDI.jpg">
+            <img src="Hair3.jpg">
         </div>
-    </section>
 
-    <!-- Packages Section -->
-    <section id="packages" class="packages section-padding">
-        <div class="container">
-            <div class="text-center reveal fade-up">
-                <h2 class="section-title">Luxury <span>Packages</span></h2>
-            </div>
-            <div class="grid-packages">
-                <div class="glass-card package-card reveal slide-up">
-                    <h3>Party Glam</h3>
-                    <div class="price">Customized</div>
-                    <ul class="package-features">
-                        <li>Flawless Base</li>
-                        <li>Eye Makeup (Smokey/Glitter)</li>
-                        <li>Hairstyling</li>
-                        <li>Lashes Included</li>
-                    </ul>
-                    <a href="#appointment" class="btn btn-outline w-100">Select Package</a>
-                </div>
-                <div class="glass-card package-card premium reveal slide-up" style="transition-delay: 0.1s;">
-                    <div class="popular-tag">Most Popular</div>
-                    <h3>Premium Bridal</h3>
-                    <div class="price">Signature</div>
-                    <ul class="package-features">
-                        <li>3D/Airbrush Bridal Makeup</li>
-                        <li>Advanced Hairstyling</li>
-                        <li>Premium Mink Lashes</li>
-                        <li>Jewelry Setting</li>
-                        <li>Pre-Bridal Glow Facial</li>
-                    </ul>
-                    <a href="#appointment" class="btn btn-primary btn-glow w-100">Select Package</a>
-                </div>
-                <div class="glass-card package-card reveal slide-up" style="transition-delay: 0.2s;">
-                    <h3>Monthly Care</h3>
-                    <div class="price">Routine</div>
-                    <ul class="package-features">
-                        <li>Whitening Facial</li>
-                        <li>Manicure & Pedicure</li>
-                        <li>Protein Hair Spa</li>
-                        <li>Full Body Waxing</li>
-                    </ul>
-                    <a href="#appointment" class="btn btn-outline w-100">Select Package</a>
-                </div>
-            </div>
+    </div>
+</section>
+
+<!-- Appointment -->
+<section id="appointment" class="appointment section-padding">
+    <div class="container split-layout">
+
+        <!-- Form -->
+        <div class="glass-card">
+            <h3>Book Appointment</h3>
+
+            <form>
+                <input type="text" placeholder="Full Name" required>
+                <input type="tel" placeholder="Phone Number" required>
+
+                <select required>
+                    <option>Select Service</option>
+                    <option>Bridal Makeup</option>
+                    <option>Party Makeup</option>
+                    <option>Hair Styling</option>
+                </select>
+
+                <input type="date" required>
+                <input type="time" required>
+
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
         </div>
-    </section>
 
-    <!-- Gallery Section -->
-    <section id="gallery" class="gallery section-padding">
-        <div class="container">
-            <div class="text-center reveal fade-up">
-                <h2 class="section-title">The <span>Gallery</span></h2>
-            </div>
-            <div class="masonry-grid reveal fade-up">
-                <div class="gallery-item"><img src="hairs1.jpg" alt="Makeup 1"></div>
-                <div class="gallery-item"><img src="hairs2.jpg" alt="Makeup 2"></div>
-                <div class="gallery-item"><img src="MEHNDI.jpg" alt="Makeup 3"></div>
-                <div class="gallery-item"><img src="Hair3.jpg" alt="Makeup 4"></div>
-                <div class="gallery-item"><img src="Hair4.jpg" alt="Makeup 5"></div>
-            </div>
+        <!-- Contact -->
+        <div class="glass-card">
+
+            <h2>Contact Info</h2>
+
+            <p><i class="fas fa-map-marker-alt"></i> House C, 206, 35/C Korangi 4, Karachi</p>
+            <p><i class="fas fa-phone"></i> 03190542841</p>
+
+            <a href="https://maps.app.goo.gl/vVLfZAcWs2c8MZ1A9" target="_blank">
+                View on Google Maps
+            </a>
+
         </div>
-    </section>
 
-    <!-- Appointment & Contact Section -->
-    <section id="appointment" class="appointment section-padding">
-        <div class="container split-layout">
-            <!-- Glassmorphism Form -->
-            <div class="form-container glass-card reveal slide-left">
-                <h3>Book Your <span class="text-glow">Session</span></h3>
-                <form id="booking-form">
-                    <div class="input-group">
-                        <input type="text" required placeholder="Full Name">
-                    </div>
-                    <div class="input-group">
-                        <input type="tel" required placeholder="Phone Number">
-                    </div>
-                    <div class="input-group">
-                        <select required>
-                            <option value="" disabled selected>Select Service</option>
-                            <option value="bridal">Bridal Makeup</option>
-                            <option value="party">Party Makeup</option>
-                            <option value="hair">Hair Styling / Care</option>
-                            <option value="skin">Skin Care / Facial</option>
-                        </select>
-                    </div>
-                    <div class="grid-2">
-                        <div class="input-group">
-                            <input type="date" required>
-                        </div>
-                        <div class="input-group">
-                            <input type="time" required>
-                        </div>
-                    </div>
-                    <div class="input-group">
-                        <textarea rows="3" placeholder="Special requirements or message..."></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary btn-glow w-100">Confirm Booking</button>
-                </form>
-            </div>
+    </div>
+</section>
 
-            <!-- Contact Info -->
-            <div class="contact-info reveal slide-right">
-                <h2 class="section-title">Visit <span>Us</span></h2>
-                <div class="glass-card info-card">
-                    <div class="info-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <h4>Location</h4>
-                            <p>Shadman Town sector 14 B, Karachi, Pakistan</p>
-                        </div>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-phone-alt"></i>
-                        <div>
-                            <h4>Call Us</h4>
-                            <p>0336 2290381</p>
-                        </div>
-                    </div>
-                    <div class="info-item">
-                        <i class="fab fa-whatsapp"></i>
-                        <div>
-                            <h4>WhatsApp</h4>
-                            <p>+92 336 2290381</p>
-                        </div>
-                    </div>
-                    <div class="social-links mt-4">
-                        <a href="https://wa.me/923362290381" class="social-icon" target="_blank"><i class="fab fa-whatsapp"></i></a>
-                        <a href="https://tiktok.com/@annietahir7" class="social-icon" target="_blank"><i class="fab fa-tiktok"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<!-- Footer -->
+<footer class="footer">
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container text-center">
-            <h2 class="footer-logo">Jasmine<span>.</span></h2>
-            <p class="tagline">Luxury Bridal Makeup & Beauty Studio</p>
-            <div class="footer-bottom">
-                <p>&copy; 2026 Jasmine Beauty Salon. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
+    <h2>Mahnoor<span>.</span></h2>
 
-    <!-- Back to top -->
-    <a href="#home" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+    <p>Luxury Bridal Makeup & Beauty Parlor</p>
 
-    <script src="script.js"></script>
+    <p>&copy; 2026 Mahnoor Beauty Parlor. All Rights Reserved.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
 </body>
 </html>
